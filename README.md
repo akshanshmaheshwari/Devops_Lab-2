@@ -2,8 +2,8 @@
 
 **Student Name:** Akshansh Maheshwari  
 **Roll Number:** 2301730153  
-**GitHub Profile:** [@Akash2347](https://github.com/Akash2347)  
-**Repository:** [https://github.com/Akash2347/Devops-Lab-2.git](https://github.com/Akash2347/Devops-Lab-2.git)  
+**GitHub Profile:** [@akshanshmaheshwari](https://github.com/akshanshmaheshwari)  
+**Repository:** [https://github.com/akshanshmaheshwari/Devops_Lab-2.git](https://github.com/akshanshmaheshwari/Devops_Lab-2.git)  
 **Email Address:** maheshwariakshansh933@gmail.com
 **Course:** DevOps Engineering Laboratory  
 **Assessment:** Lab 2 Assessment (50 Marks Total)  
